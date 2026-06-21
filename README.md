@@ -2,7 +2,7 @@
 
 Welcome to the official repository of my personal portfolio website. This website showcases my projects, professional experience, skills, and features an interactive AI chat interface.
 
-🔗 **Live Portfolio:** [https://github.com/Taskmaster-1/Portfolio](https://github.com/Taskmaster-1/Portfolio)  
+🔗 **Live Portfolio:** [Portfolio](https://portfolio-theta-three-ffuyae3d9e.vercel.app/)  
 📧 **Email:** [i.am.vivekyadav5223@gmail.com](mailto:i.am.vivekyadav5223@gmail.com)
 
 ---
